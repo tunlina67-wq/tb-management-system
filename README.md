@@ -43,6 +43,14 @@ python tb_management_app.py
 Keep `tb_database.db` and `ER_diagram_TB.png` in the same folder as the script.
 
 ## Screenshots
+
+| | |
+|---|---|
+| ![Screenshot 1](report.png) | ![Screenshot 2](report%20(2).png) |
+| ![Screenshot 3](report3.png) | ![Screenshot 4](report4.png) |
+
+## Author
+**Tun Lin Aung** – [GitHub](https://github.com/tunlina67-wq)
 _Add screenshots of the Patients page and the Reports page here._
 
 ## Author
