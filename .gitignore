@@ -1,1 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
 
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Packaging (PyInstaller)
+build/
+dist/
+*.spec
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# SQLite database files (see note below)
+# *.db
+# *.sqlite
+# *.sqlite3
